@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "日程与通知",
+    "description": "侧栏里的 Google 日历与待办；会话完成、需要决策或报错时推到微信、ntfy、本机通知。",
+    "detail": "docs/DETAIL.md"
+  }
+}

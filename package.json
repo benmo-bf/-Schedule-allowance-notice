@@ -1,0 +1,37 @@
+{
+    "name":  "dsh-agenda",
+    "version":  "0.2.1",
+    "private":  true,
+    "description":  "日程与通知：Google 日历/任务侧栏面板，会话完成/需要决策/报错时推送到 ntfy 和本机，微信等通道可选。",
+    "type":  "module",
+    "main":  "lib/index.js",
+    "exports":  {
+                    ".":  "./lib/index.js",
+                    "./client":  "./lib/client.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "lib",
+                  "locale/*.json",
+                  "cordis.patch.yml",
+                  "docs",
+                  "icon.svg",
+                  "README.md",
+                  "INSTALL.md"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-sidebar",
+                                              "@deepseek-ai/dsh-client-ui-layout"
+                                          ]
+                           }
+            }
+}

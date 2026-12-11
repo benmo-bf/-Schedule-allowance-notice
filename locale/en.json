@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agenda & notifications",
+    "description": "Google Calendar and Tasks in a sidebar panel, with pushes to WeChat, ntfy, and this PC when a session finishes, needs a decision, or fails.",
+    "detail": "docs/DETAIL.md"
+  }
+}

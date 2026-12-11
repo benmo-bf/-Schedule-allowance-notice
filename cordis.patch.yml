@@ -1,0 +1,18 @@
+# dsh-agenda — bundle patch
+#
+# 只挂 Host 半侧；Web 半侧由 package.json 的 dsh.client 声明。
+# 下面这些值可以直接改，改完保存后插件按新配置重启。
+# Google 的 Client ID / Secret / refresh token 不在这里：它们走 DSH 凭据库。
+- insert:
+    - id: agenda
+      name: dsh-agenda
+      config:
+        # 访问 Google 用的本机代理。留空 = 直连；面板里的「网络代理」优先。
+        proxyUrl: http://127.0.0.1:7890
+        # 这些会话的「完成/出错」不推：默认排除微信 bot 自己的会话，避免自己吵自己。
+        ignoreSessions:
+          - wechat-main
+        # 每分钟最多发几条，超过的丢弃（防刷屏）。
+        maxPerMinute: 6
+        # 待办提醒扫描间隔（毫秒）。
+        pollMs: 60000
