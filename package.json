@@ -18,6 +18,7 @@
                   "cordis.patch.yml",
                   "docs",
                   "icon.svg",
+                  "showcase",
                   "README.md",
                   "INSTALL.md"
               ],

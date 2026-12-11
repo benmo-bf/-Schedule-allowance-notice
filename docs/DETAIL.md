@@ -54,8 +54,8 @@ userinfo.email                      只用来显示是哪个账号
 
 ## 三、更稳的实时推送（可选）
 
-- **ntfy**：手机装 ntfy App，订阅一个 topic（公开 `https://ntfy.sh/你的topic`，或自建服务器），
-  把 topic 地址填进面板，勾上「ntfy」。没有微信那种「不能主动发起」的限制。
+- **ntfy**：手机装 ntfy App。Android 从 [Google Play](https://play.google.com/store/apps/details?id=io.heckel.ntfy) 安装（包名 `io.heckel.ntfy`），也可以用 [F-Droid](https://f-droid.org/packages/io.heckel.ntfy/)；iPhone 在 App Store 搜 ntfy，或打开 [这个页面](https://apps.apple.com/app/ntfy/id1625396347)。订阅一个 topic（公开 `https://ntfy.sh/你的topic`，或自建服务器），
+  把 topic 地址填进面板，勾上「ntfy」。没有微信那种「不能主动发起」的限制。别的 agent 要借用这条通知，就向同一个 topic 发同样格式的 POST，见 README 的「别的 agent 走同一条 ntfy」。
   - **优先级**：报错 = 5（max，横幅+响铃）、需要决策 = 4（high）、任务完成 = 3（default）、
     待办到期 = 4（已过期）或 3。
   - **标签**：`warning` / `question` / `white_check_mark` / `alarm_clock` / `bell`，App 里会显示对应图标。
